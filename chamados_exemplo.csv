@@ -1,0 +1,19 @@
+ID;Título;Status;Prioridade;Categoria;Solicitante;Técnico;Data de abertura;Data de solução
+101;Impressora da recepção não imprime etiquetas;Fechado;Média;Impressora;Recepção;Suporte N1 - Técnico A;2026-11-03 08:12:00;2026-11-03 10:45:00
+102;Sistema de regulação médica muito lento;Em atendimento (atribuído);Muito alta;Sistema de Saúde;Regulação Médica;Suporte N1 - Técnico B;2026-11-28 09:05:00;
+103;Computador do consultório 03 não liga;Solucionado;Alta;Hardware;Consultório 03;Suporte N1 - Técnico A;2026-11-10 07:50:00;2026-11-10 12:20:00
+104;Senha expirada - acesso ao prontuário eletrônico;Fechado;Média;Acesso e Permissões;Enfermagem - Posto 2;Suporte N1 - Técnico C;2026-11-05 13:30:00;2026-11-05 14:05:00
+105;Ramal telefônico da triagem sem tom de discar;Pendente;Baixa;Telefonia;Triagem;Suporte N1 - Técnico B;2026-11-20 10:15:00;
+106;E-mail institucional não sincroniza no celular;Solucionado;Média;E-mail;Administração;Suporte N1 - Técnico A;2026-11-12 09:40:00;2026-11-12 16:10:00
+107;Monitor da enfermaria com imagem piscando;Novo;Média;Hardware;Enfermagem - Posto 1;Suporte N1 - Técnico C;2026-11-29 08:25:00;
+108;Painel de senhas do pronto atendimento travado;Em atendimento (atribuído);Muito alta;Sistema de Saúde;Pronto Atendimento;Suporte N1 - Técnico A;2026-11-29 07:15:00;
+109;Leitor de código de barras da farmácia não funciona;Fechado;Alta;Hardware;Farmácia;Suporte N1 - Técnico B;2026-11-08 11:00:00;2026-11-09 09:30:00
+110;Wi-Fi instável na sala de observação;Em atendimento (planejado);Alta;Rede;Pronto Atendimento;Suporte N1 - Técnico B;2026-11-25 15:45:00;
+111;Webcam da sala de telemedicina sem áudio;Solucionado;Média;Hardware;Telemedicina;Suporte N1 - Técnico C;2026-11-15 08:05:00;2026-11-15 11:55:00
+112;Erro ao anexar exame na pasta compartilhada;Fechado;Baixa;Software;Laboratório;Suporte N1 - Técnico A;2026-11-06 14:20:00;2026-11-07 10:00:00
+113;Nobreak da sala de servidores apitando sem parar;Novo;Muito alta;Infraestrutura;Sala de Servidores;Suporte N1 - Técnico B;2026-11-30 06:40:00;
+114;Teclado e mouse sem fio não respondem;Fechado;Baixa;Hardware;Faturamento;Suporte N1 - Técnico C;2026-11-04 09:10:00;2026-11-04 09:50:00
+115;Usuário novo sem acesso ao sistema de gestão;Pendente;Média;Acesso e Permissões;Recursos Humanos;Suporte N1 - Técnico A;2026-11-27 16:30:00;
+116;Scanner de documentos do arquivo não digitaliza;Solucionado;Média;Hardware;Arquivo Médico;Suporte N1 - Técnico B;2026-11-18 10:35:00;2026-11-19 13:15:00
+117;Atualização do navegador para uso da telemedicina;Fechado;Baixa;Software;Telemedicina;Suporte N1 - Técnico C;2026-11-11 08:45:00;2026-11-11 10:15:00
+118;Sistema de gestão fora do ar para todo o setor;Em atendimento (atribuído);Muito alta;Sistema de Saúde;Recepção;Suporte N1 - Técnico A;2026-11-30 08:02:00;
